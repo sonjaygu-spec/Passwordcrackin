@@ -27,3 +27,4 @@ android.ndk = 27b
 android.archs = arm64-v8a
 
 android.accept_sdk_license = True
+android.sdk = 35
