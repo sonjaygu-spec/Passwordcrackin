@@ -22,7 +22,7 @@ warn_on_root = 0
 
 android.api = 33
 android.minapi = 23
-android.ndk = 25b
+android.ndk = 27b
 
 android.archs = arm64-v8a
 
